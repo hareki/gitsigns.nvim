@@ -1028,6 +1028,19 @@ preview_config                                *gitsigns-config-preview_config*
     Option overrides for the Gitsigns preview window. Table is passed directly
     to `nvim_open_win`.
 
+get_popup_max_height                    *gitsigns-config-get_popup_max_height*
+    Type: `function|number`, Default: `nil`
+
+    Maximum height for popup windows. Can be a number or a function that
+    returns a number.
+
+    When a function:
+      Parameters: ~
+        None
+
+      Return: ~
+        Maximum height as a number.
+
 auto_attach                                      *gitsigns-config-auto_attach*
     Type: `boolean`, Default: `true`
 
